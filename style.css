@@ -222,3 +222,5 @@ body[data-page=ung-tuyen] .recruitment-footer{display:block!important}
 .about-section{border-top:1px solid #ffffff17;padding-top:56px}
 @media(max-width:800px){.about-grid{grid-template-columns:1fr;gap:18px}.about-grid h2{font-size:26px}.footer-cols{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.footer-cols{grid-template-columns:1fr}}
+
+@media(max-width:600px){body[data-page=ung-tuyen] .talent-header{justify-content:center}body[data-page=ung-tuyen] .talent-brand{margin:0 auto}body[data-page=ung-tuyen] .jd-section .jd-clips{grid-template-columns:repeat(2,minmax(0,1fr))}}
