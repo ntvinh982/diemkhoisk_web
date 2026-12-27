@@ -61,4 +61,4 @@
 
 // Ẩn "#ung-tuyen" khỏi thanh địa chỉ (trang tuyển dụng là trang mặc định)
 (function(){function strip(){if(location.hash==='#ung-tuyen'&&history.replaceState)history.replaceState(null,'',location.pathname+location.search);}
-window.addEventListener('load',function(){setTimeout(strip,300);});window.addEventListener('hashchange',function(){setTimeout(strip,50);});})();
+window.addEventListener('hashchange',strip);document.addEventListener('DOMContentLoaded',function(){strip();setTimeout(strip,0);});window.addEventListener('load',strip);strip();})();
