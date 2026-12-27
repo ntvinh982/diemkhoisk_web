@@ -189,3 +189,9 @@ body[data-page=ung-tuyen] .campaign-hero>img{margin-bottom:26px}
 
 .income-breakdown{margin:20px 0;border:1px solid #624575;border-radius:10px;padding:16px}.income-breakdown>summary{cursor:pointer;color:#efdbb2;font-weight:600}.income-breakdown .policy-note{line-height:1.8}.income-breakdown ul{padding-left:22px}
 .online-profile{display:none!important}
+body[data-page=ung-tuyen] .success-box{background:linear-gradient(160deg,#33244a,#211833);border:1px solid #5a4678;color:#f1e8d6}
+body[data-page=ung-tuyen] .success-box h2{color:#f6e2b3}
+body[data-page=ung-tuyen] .success-box p{color:#e6dcc8}
+body[data-page=ung-tuyen] .success-box strong{color:#f6e2b3}
+body[data-page=ung-tuyen] .success-box .button{background:transparent;color:#f6e2b3;border-color:#c9a864}
+body[data-page=ung-tuyen] .success-box .button:hover{background:#4a3a66}
