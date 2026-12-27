@@ -105,7 +105,7 @@ function lowerPanels(){
   return `<div class="lower-grid"><section class="panel"><div class="section-heading"><h2>Nguồn ứng viên</h2><span class="eyebrow">SỐ HỒ SƠ</span></div>${sources.map(x=>`<div class="source-row"><span>${x.s}</span><div class="source-bar"><span style="width:${x.n/max*100}%"></span></div><b>${x.n}</b></div>`).join('')||'<p class="empty">Chưa có hồ sơ đang theo dõi.</p>'}</section><section class="panel"><div class="section-heading"><h2>Lịch đã đặt</h2><a href="#lich-hen" class="text-link">Xem tất cả ↗</a></div>${appointments().slice(0,3).map(appointmentRow).join('')||'<p class="empty">Đặt lịch từ hồ sơ ứng viên.</p>'}</section></div>`;
 }
 function render(){
-  const route=location.hash.slice(1)||'tong-quan';
+  const route=location.hash.slice(1)||((typeof currentMember!=='undefined'&&currentMember&&currentMember.role)?'tong-quan':'ung-tuyen');
   document.body.dataset.page=route;
   if(window.DK_ONLINE){queueMicrotask(syncChrome);if(onlineRouteGate(route))return;}
   const titles={'tong-quan':'Tổng quan','ung-vien':'Ứng viên','lich-hen':'Lịch phỏng vấn','vi-tri':'Vị trí tuyển dụng','ung-tuyen':'Trang ứng tuyển','cai-dat':'Cài đặt','tai-khoan':'Tài khoản','trung-tuyen':'Trúng tuyển','thung-rac':'Thùng rác','video-thuc-te':'Video thực tế'};

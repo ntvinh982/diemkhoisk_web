@@ -17,7 +17,7 @@ async function bootOnline(){
     recruitmentContent=content;currentMember=session.user;
     state=currentMember?.role?await remote('/api/candidates'):{version:1,candidates:[]};
     onlineReady=true;
-    if(!location.hash)location.hash=currentMember?.role?'tong-quan':'ung-tuyen';
+    if(!location.hash&&currentMember?.role)location.hash='tong-quan';
     render();syncChrome();
     syncTimer=setInterval(syncOnline,5000);
     document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncOnline();});
