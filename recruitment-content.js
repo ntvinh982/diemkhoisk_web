@@ -58,14 +58,14 @@ const DEFAULT_RECRUITMENT_CONTENT = {
       "id": "faq_11",
       "category": "Thử việc",
       "question": "Thử việc nhận bao nhiêu?",
-      "answer": "Thử việc một tháng, thu nhập 7.770.000–9.250.000 đồng/tháng tùy từng ứng viên. Chính sách tại công ty áp dụng thử nghiệm cho 10 Host đầu tiên.",
+      "answer": "Thử việc một tháng, thu nhập 7.700.000–9.200.000 đồng/tháng tùy từng ứng viên. Chính sách tại công ty áp dụng thử nghiệm cho 10 Host đầu tiên.",
       "active": true
     },
     {
       "id": "faq_12",
       "category": "Thử việc",
       "question": "Kết thúc thử việc sớm được thanh toán thế nào?",
-      "answer": "Mức 259.000 đồng/ngày áp dụng khi kết thúc sớm do không đáp ứng thời gian hoặc trạng thái, phong độ làm việc. Các lý do khác và kỳ thanh toán cần được xác nhận riêng.",
+      "answer": "Mức 260.000 đồng/ngày áp dụng khi kết thúc sớm do không đáp ứng thời gian hoặc trạng thái, phong độ làm việc. Các lý do khác và kỳ thanh toán cần được xác nhận riêng.",
       "active": true
     },
     {
