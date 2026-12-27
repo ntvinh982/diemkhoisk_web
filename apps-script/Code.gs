@@ -50,6 +50,20 @@ function doPost(e) {
     sheet.appendRow([id, new Date(), name, clean(d.role, 40), phone, clean(d.zaloPhone, 40), clean(d.preferredContact, 40),
       clean(d.city, 100), clean(d.experience, 300), clean(d.talent, 500), clean(d.tiktok, 200), clean(d.shift, 100),
       clean(d.source, 120) || 'Website', clean(d.notes, 3000), clean(d.answersText, 4000), avatarUrl, 'Hồ sơ mới', '', clean(d.birth, 10), ({ vi: 'Tiếng Việt', en: 'English', zh: '中文' })[d.lang] || '']);
+    // Gửi email báo hồ sơ mới (chỉ gửi nếu đã đặt NOTIFY_EMAIL trong Thuộc tính tập lệnh; lỗi gửi mail không làm hỏng việc nhận hồ sơ)
+    try {
+      var to = props.getProperty('NOTIFY_EMAIL');
+      if (to) {
+        MailApp.sendEmail({
+          to: to,
+          subject: 'Hồ sơ ứng tuyển mới: ' + name + ' (' + id + ')',
+          body: 'Có hồ sơ mới trên website Điểm Khởi - SK\n\nMã: ' + id + '\nHọ tên: ' + name + '\nVị trí: ' + clean(d.role, 40) +
+            '\nSố điện thoại: ' + phone + '\nTỉnh/thành: ' + clean(d.city, 100) + '\nNgày/năm sinh: ' + clean(d.birth, 10) +
+            '\nNgôn ngữ: ' + (({ vi: 'Tiếng Việt', en: 'English', zh: '中文' })[d.lang] || '') +
+            '\n\nXem đầy đủ trong Google Sheet: ' + SpreadsheetApp.getActive().getUrl()
+        });
+      }
+    } catch (mailErr) {}
     return out({ ok: true, id: id });
   } catch (err) {
     return out({ ok: false, error: 'Lỗi máy chủ, vui lòng thử lại.' });

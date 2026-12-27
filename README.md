@@ -21,3 +21,6 @@ Giao diện + nội dung + video chạy trên GitHub Pages. Hồ sơ ứng viên
 ## 4. Chống spam
 - Có sẵn, không cần cấu hình: ô ẩn chống bot, mỗi số điện thoại chỉ gửi 1 lần/10 phút, tối đa 40 hồ sơ/giờ (đổi `MAX_PER_HOUR` trong Code.gs).
 - Nên bật thêm Cloudflare Turnstile (free): vào dash.cloudflare.com > Turnstile > Add widget, Widget Mode chọn **Invisible**, Hostname thêm `ntvinh982.github.io` (và tên miền riêng nếu có). Dán **Site key** vào `DK_TURNSTILE_SITEKEY` trong `runtime-config.js`. Dán **Secret key** vào Apps Script: Project Settings > Script properties > thêm `TURNSTILE_SECRET`. Sau đó Triển khai phiên bản mới.
+
+## Nhận email khi có hồ sơ mới
+Vào Apps Script > Project Settings (bánh răng) > Script properties > thêm `NOTIFY_EMAIL` = email nhận thông báo (nhiều email cách nhau bằng dấu phẩy). Dán Code.gs bản mới rồi Triển khai > Quản lý triển khai > Sửa > Phiên bản mới; lần đầu Google sẽ hỏi cấp quyền gửi email, bấm Cho phép. Email không nằm trong mã nguồn công khai.
