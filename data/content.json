@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 59,
+  "revision": 60,
   "updatedAt": "2026-12-22T03:21:10.142Z",
   "faq": [
     {
@@ -37,13 +37,6 @@
       "active": true,
       "category": "Điều kiện ứng tuyển",
       "answer": "Đợt tuyển hiện tại dành cho độ tuổi lao động từ 18 tuổi trở lên và ưu tiên nữ."
-    },
-    {
-      "id": "faq_10",
-      "category": "Online tại nhà",
-      "question": "Có thể làm online tại nhà không?",
-      "answer": "Có. LIVE 4 giờ/ngày, đạt từ 350K coin/tháng nhận 3.500.000 đồng/tháng. Chưa đạt thì không nhận khoản lương này. Bạn cần chuẩn bị không gian, thiết bị và đường truyền phù hợp.",
-      "active": true
     },
     {
       "id": "faq_11",
@@ -134,34 +127,6 @@
       "category": "Chính sách",
       "question": "Chính sách này áp dụng cho ai?",
       "answer": "Cơ cấu tại công ty là chính sách thử nghiệm cho 10 Host đầu tiên, có thể xem xét điều chỉnh sau một tháng theo dữ liệu tuyển dụng. Ứng viên đặc biệt xuất sắc được trao đổi riêng. Không suy ra số suất còn lại hoặc chế độ cho người thứ 11. Hình thức online tại nhà được trình bày thành mục riêng.",
-      "active": true
-    },
-    {
-      "id": "faq_20261222_coins",
-      "category": "Chính sách",
-      "question": "350K, 600K và 1M là gì?",
-      "answer": "Đây là coin quà tặng để xét KPI theo tháng. K là nghìn coin, M là triệu coin. Mốc KPI không phải số tiền lương hoặc số tiền Host được rút.",
-      "active": true
-    },
-    {
-      "id": "faq_20261222_onlinepay",
-      "category": "Online tại nhà",
-      "question": "Online tại nhà nhận lương thế nào?",
-      "answer": "LIVE 4 giờ/ngày, đạt từ 350K coin/tháng nhận 3.500.000 đồng/tháng. Đây là cơ chế riêng, không cộng với cơ cấu lương tại công ty.",
-      "active": true
-    },
-    {
-      "id": "faq_20261222_onlinenot",
-      "category": "Online tại nhà",
-      "question": "Chưa đạt 350K coin có nhận 3.500.000 VNĐ không?",
-      "answer": "Không. Chưa đạt 350K coin/tháng thì không nhận khoản lương 3.500.000 VNĐ. Đây là điều kiện riêng của online tại nhà; cách đối soát các khoản khác phải được xác nhận riêng.",
-      "active": true
-    },
-    {
-      "id": "faq_20261222_extra",
-      "category": "Online tại nhà",
-      "question": "Làm thêm ngoài 4 giờ LIVE được tính thế nào?",
-      "answer": "Mức làm thêm là 33.000 đồng/giờ ngoài 4 giờ LIVE/ngày. Điều kiện duyệt giờ và cách xử lý khi chưa đạt KPI cần thống nhất trước khi làm thêm.",
       "active": true
     }
   ],
