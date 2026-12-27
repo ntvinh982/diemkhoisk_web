@@ -2,6 +2,15 @@
 // Bản dịch giao diện: khóa là câu tiếng Việt gốc (Unicode NFC).
 window.DK_I18N={
 "en": {
+"Về chúng tôi": "About us",
+"VỀ CHÚNG TÔI": "ABOUT US",
+"Công ty Điểm Khởi - SK Cần Thơ, thuộc Agency PandaFox SK.": "Điểm Khởi - SK Cần Thơ, part of PandaFox SK Agency.",
+"Chúng tôi là một agency quốc tế, chuyên về livestream trên TikTok, với các đội ngũ đặt tại Hoa Kỳ, Việt Nam và Trung Quốc. Rất nhiều streamer đã vươn lên cấp độ A1 trên chỉ trong thời gian ngắn.": "We are an international agency specialising in TikTok livestreaming, with teams based in the United States, Vietnam and China. Many streamers have reached A1 level in a short time.",
+"Xem fan page Facebook": "Visit our Facebook page",
+"Fan page Facebook": "Facebook page",
+"Hotline / Zalo": "Hotline / Zalo",
+"Mr. Vinh": "Mr. Vinh",
+
 "CÔNG TY TNHH MTV ĐIỂM KHỞI-SK": "ĐIỂM KHỞI-SK ONE-MEMBER CO., LTD.",
 "Thông tin pháp lý": "Legal information",
 "Mã số doanh nghiệp: 1801846798": "Business registration number: 1801846798",
@@ -227,6 +236,14 @@ window.DK_I18N={
 "Không qua được bước kiểm tra chống spam. Vui lòng tải lại trang và thử lại.": "The anti-spam check failed. Please reload the page and try again."
 },
 "zh": {
+"VỀ CHÚNG TÔI": "关于我们",
+"Công ty Điểm Khởi - SK Cần Thơ, thuộc Agency PandaFox SK.": "Điểm Khởi - SK 芹苴公司，隶属 PandaFox SK 经纪公司。",
+"Chúng tôi là một agency quốc tế, chuyên về livestream trên TikTok, với các đội ngũ đặt tại Hoa Kỳ, Việt Nam và Trung Quốc. Rất nhiều streamer đã vươn lên cấp độ A1 trên chỉ trong thời gian ngắn.": "我们是一家专注于 TikTok 直播的国际经纪公司，团队分布在美国、越南和中国。许多主播在很短的时间内就晋升到了 A1 级别。",
+"Xem fan page Facebook": "访问 Facebook 主页",
+"Fan page Facebook": "Facebook 主页",
+"Hotline / Zalo": "热线 / Zalo",
+"Mr. Vinh": "Vinh 先生",
+
 "CÔNG TY TNHH MTV ĐIỂM KHỞI-SK": "ĐIỂM KHỞI-SK 一人有限责任公司",
 "Thông tin pháp lý": "法律信息",
 "Mã số doanh nghiệp: 1801846798": "企业代码：1801846798",

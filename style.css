@@ -216,3 +216,9 @@ body[data-page=ung-tuyen] .recruitment-footer{display:block!important}
 .footer-cols{grid-template-columns:1fr 1.2fr}
 
 @media(max-width:600px){body[data-page=ung-tuyen] .talent-header{flex-wrap:wrap;row-gap:6px}body[data-page=ung-tuyen] .talent-nav{width:100%;justify-content:space-between}.lang-switch{margin-left:auto}}
+
+.zalo-link{color:#f4dfb3;font-weight:700;font-size:18px;text-decoration:none}.zalo-link.fb{font-size:14px;font-weight:500}.footer-cols{grid-template-columns:1.1fr 1fr 1.2fr}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin-top:14px}.about-grid h2{margin:0;font-size:34px;line-height:1.2}.about-grid p{margin:0 0 22px;font-size:17px;line-height:1.75;color:#e4d8ea}
+.about-section{border-top:1px solid #ffffff17;padding-top:56px}
+@media(max-width:800px){.about-grid{grid-template-columns:1fr;gap:18px}.about-grid h2{font-size:26px}.footer-cols{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.footer-cols{grid-template-columns:1fr}}
