@@ -54,7 +54,7 @@
   let timer;const obs=new MutationObserver(()=>{clearTimeout(timer);timer=setTimeout(run,30);});
   function setLang(l){if(!LANGS.includes(l))return;lang=l;try{localStorage.setItem('dk_lang',l);}catch{}run();}
   document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-lang]');if(b){e.preventDefault();setLang(b.dataset.lang);}});
-  window.DK_setLang=setLang;
+  window.DK_setLang=setLang;window.DK_getLang=()=>lang;
   document.addEventListener('DOMContentLoaded',run);
   if(document.readyState!=='loading')run();
 })();

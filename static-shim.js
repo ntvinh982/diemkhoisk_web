@@ -30,7 +30,7 @@
   async function sendApplication(payload){
     const url=window.DK_APPS_SCRIPT_URL;if(!url)throw Error('Biểu mẫu chưa được kết nối Google Sheet. Vui lòng liên hệ công ty qua số điện thoại.');
     const turnstileToken=await getTurnstileToken();
-    const body=JSON.stringify({...payload,answersText:readable(payload),website:'',turnstileToken}); // ô "website" bỏ trống: chống bot
+    const body=JSON.stringify({...payload,answersText:readable(payload),website:'',lang:(window.DK_getLang?window.DK_getLang():'vi'),turnstileToken}); // ô "website" bỏ trống: chống bot
     let r;try{r=await fetch(url,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body});}catch{throw Error('Chưa gửi được hồ sơ. Vui lòng kiểm tra mạng và thử lại.');}
     let d;try{d=await r.json();}catch{throw Error('Chưa xác nhận được hồ sơ đã gửi. Vui lòng thử lại hoặc liên hệ công ty.');}
     if(!d.ok)throw Error(d.error||'Chưa gửi được hồ sơ.');

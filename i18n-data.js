@@ -220,6 +220,7 @@ window.DK_I18N={
 "Không qua được bước kiểm tra chống spam. Vui lòng tải lại trang và thử lại.": "The anti-spam check failed. Please reload the page and try again."
 },
 "zh": {
+".": "。",
 "Công việc": "工作内容",
 "Hỏi đáp": "常见问题",
 "Ứng tuyển ngay": "立即应聘",
