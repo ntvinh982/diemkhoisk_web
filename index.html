@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Điểm Khởi - SK | Tuyển dụng tại Cần Thơ</title>
+<meta name="description" content="Ứng tuyển Học viên và Host/Streamer tại Công Ty TNHH Điểm Khởi - SK, Cần Thơ. Xem video công việc thực tế, giải đáp thắc mắc và gửi hồ sơ trực tuyến.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body data-page="ung-tuyen">
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand logo-brand" href="#tong-quan" aria-label="Điểm Khởi - SK - Tổng quan"><span class="agency-wordmark">Điểm Khởi<span> - SK</span></span></a>
+    <div class="workspace-label">KHÔNG GIAN TUYỂN DỤNG <span>01</span></div>
+    <nav aria-label="Điều hướng chính">
+      <a href="#tong-quan" data-nav="tong-quan"><span>◫</span>Tổng quan</a>
+      <a href="#ung-vien" data-nav="ung-vien"><span>☷</span>Ứng viên <b id="navCount">0</b></a>
+      <a href="#trung-tuyen" data-nav="trung-tuyen"><span>✧</span>Trúng tuyển <b id="hiredCount">0</b></a>
+      <a href="#lich-hen" data-nav="lich-hen"><span>▦</span>Lịch phỏng vấn</a>
+      <a href="#vi-tri" data-nav="vi-tri"><span>▣</span>Vị trí tuyển dụng</a>
+      <a href="#cai-dat" data-nav="cai-dat"><span>⚙</span>Cài đặt</a>
+      <a href="#tai-khoan" data-nav="tai-khoan" data-online-only hidden><span>♙</span>Tài khoản</a>
+    </nav>
+    <div class="sidebar-bottom"><div class="sidebar-callout"><span class="eyebrow">TRẢI NGHIỆM ỨNG VIÊN</span><p>Một khởi đầu mới.<br>Một hành trình riêng.</p><a href="#ung-tuyen">Xem trang ứng tuyển <span>↗</span></a></div><div class="profile"><span class="avatar">ĐK</span><span>Điểm Khởi - SK<small>Quản lý tuyển dụng</small></span><span class="status-dot"></span></div></div>
+  </aside>
+  <div class="main-shell">
+    <header class="topbar"><div class="breadcrumb">Điểm Khởi - SK <span>/</span> <span id="crumb">Tổng quan</span></div><div class="top-actions"><span class="demo-badge">ĐIỂM KHỞI - SK · TUYỂN DỤNG</span><button class="button quiet" id="exportBtn">Xuất CSV ↓</button></div></header>
+    <div class="prototype-note" id="storageNotice">Đang kết nối…</div>
+    
+    <main id="main"></main>
+    <footer>CÔNG TY TNHH ĐIỂM KHỞI - SK <span>Nuôi dưỡng tài năng. Xây dựng đội ngũ.</span><span>Tuyển dụng tại Cần Thơ</span></footer>
+  </div>
+</div>
+<dialog id="candidateDialog" class="candidate-dialog" aria-labelledby="detailTitle"><div id="candidateContent"></div></dialog>
+<dialog id="addDialog" class="add-dialog" aria-labelledby="addTitle"><div class="modal-heading"><div><span class="eyebrow">HỒ SƠ TUYỂN DỤNG</span><h2 id="addTitle">Thêm ứng viên</h2></div><button class="icon-button" type="button" data-close="addDialog" aria-label="Đóng">×</button></div><div id="addContent"></div></dialog>
+<dialog id="contentDialog" class="candidate-dialog" aria-labelledby="contentTitle"><div id="contentEditor"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="./candidate-media.js"></script>
+<script src="./runtime-config.js"></script>
+<script src="./online.js"></script>
+<script src="./static-shim.js"></script>
+<script src="./recruitment-content.js"></script>
+<script src="./videos.js"></script>
+<script src="./personnel.js"></script>
+<script src="./policy.js"></script>
+<script src="./public-experience.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
