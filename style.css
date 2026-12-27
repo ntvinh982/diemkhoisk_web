@@ -209,3 +209,8 @@ body[data-page=ung-tuyen] .application-aside{position:static!important;max-width
 .lang-switch button.active{background:#ecd199;color:#2b1a22}
 html:lang(zh) body,html:lang(zh) button,html:lang(zh) input,html:lang(zh) select,html:lang(zh) textarea{font-family:'Be Vietnam Pro','Noto Sans SC','PingFang SC','Microsoft YaHei',system-ui,sans-serif}
 html:lang(zh) body[data-page=ung-tuyen] h1,html:lang(zh) body[data-page=ung-tuyen] h2,html:lang(zh) body[data-page=ung-tuyen] .income-total,html:lang(zh) body[data-page=ung-tuyen] .talent-brand{font-family:'Playfair Display','Noto Serif SC','Songti SC','SimSun',serif;font-weight:600}
+body[data-page=ung-tuyen] .recruitment-footer{display:block!important}
+.footer-cols{display:grid;grid-template-columns:1.1fr 1fr 1.2fr;gap:36px;align-items:start}
+.footer-col{display:grid;gap:8px;font-size:13px;line-height:1.6;color:#d3c5db}.footer-col b{color:#f4dfb3;font-size:12px;letter-spacing:1px;text-transform:uppercase;margin-bottom:2px}
+.footer-copy{margin-top:28px;padding-top:18px;border-top:1px solid #ffffff17;font-size:12px;color:#a892b5}
+.footer-cols{grid-template-columns:1fr 1.2fr}
