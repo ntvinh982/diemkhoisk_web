@@ -6,7 +6,7 @@ var SHEET_NAME = 'Hồ sơ';
 var MAX_PER_HOUR = 40;   // tối đa số hồ sơ nhận mỗi giờ
 var AVATAR_FOLDER_NAME = 'Điểm Khởi - Ảnh ứng viên';
 var HEADERS = ['Mã hồ sơ', 'Thời gian', 'Họ tên', 'Vị trí', 'Số điện thoại', 'Số Zalo', 'Liên hệ ưu tiên', 'Thành phố',
-  'Kinh nghiệm', 'Năng khiếu', 'TikTok', 'Ca làm', 'Nguồn', 'Ghi chú', 'Câu trả lời sàng lọc', 'Ảnh đại diện', 'Trạng thái', 'Người phụ trách'];
+  'Kinh nghiệm', 'Năng khiếu', 'TikTok', 'Ca làm', 'Nguồn', 'Ghi chú', 'Câu trả lời sàng lọc', 'Ảnh đại diện', 'Trạng thái', 'Người phụ trách', 'Ngày/năm sinh'];
 
 function doPost(e) {
   var lock = LockService.getScriptLock();
@@ -49,7 +49,7 @@ function doPost(e) {
     cache.put(phoneKey, '1', 600); cache.put(hour, String(cnt + 1), 3600);
     sheet.appendRow([id, new Date(), name, clean(d.role, 40), phone, clean(d.zaloPhone, 40), clean(d.preferredContact, 40),
       clean(d.city, 100), clean(d.experience, 300), clean(d.talent, 500), clean(d.tiktok, 200), clean(d.shift, 100),
-      clean(d.source, 120) || 'Website', clean(d.notes, 3000), clean(d.answersText, 4000), avatarUrl, 'Hồ sơ mới', '']);
+      clean(d.source, 120) || 'Website', clean(d.notes, 3000), clean(d.answersText, 4000), avatarUrl, 'Hồ sơ mới', '', clean(d.birth, 10)]);
     return out({ ok: true, id: id });
   } catch (err) {
     return out({ ok: false, error: 'Lỗi máy chủ, vui lòng thử lại.' });
@@ -67,6 +67,7 @@ function clean(v, max) {
 function out(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
 function getSheet() {
   var ss = SpreadsheetApp.getActive(), sh = ss.getSheetByName(SHEET_NAME);
+  if (sh && sh.getLastColumn() < HEADERS.length) { sh.getRange(1, 1, 1, HEADERS.length).setValues([HEADERS]).setFontWeight('bold'); }  // bổ sung cột mới cho Sheet cũ
   if (!sh) { sh = ss.insertSheet(SHEET_NAME); sh.appendRow(HEADERS); sh.setFrozenRows(1); sh.getRange(1, 1, 1, HEADERS.length).setFontWeight('bold'); }
   return sh;
 }

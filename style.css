@@ -202,3 +202,5 @@ body[data-page=ung-tuyen] .success-box .button:hover{background:#4a3a66}
 body[data-page=ung-tuyen] .income-total{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 12px}
 body[data-page=ung-tuyen] .income-total span{display:inline;margin-top:0;font-size:16px;white-space:nowrap}
 body[data-page=ung-tuyen] .income-total{font-variant-numeric:lining-nums}
+body[data-page=ung-tuyen] .application-section{grid-template-columns:1fr!important;gap:26px!important}
+body[data-page=ung-tuyen] .application-aside{position:static!important;max-width:none}

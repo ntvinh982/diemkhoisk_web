@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 62,
+  "revision": 63,
   "updatedAt": "2026-12-22T03:21:10.142Z",
   "faq": [
     {
@@ -245,6 +245,41 @@
         {
           "id": "o_mxmok4l4_uhwqaw",
           "text": "Trên 50.000.000đ/tháng",
+          "result": "ready"
+        }
+      ]
+    },
+    {
+      "id": "duration",
+      "question": "Bạn có dự định làm việc lâu dài với công việc này không?",
+      "help": "",
+      "type": "choice",
+      "required": true,
+      "active": true,
+      "options": [
+        {
+          "id": "m1",
+          "text": "1 tháng",
+          "result": "ready"
+        },
+        {
+          "id": "m3",
+          "text": "3 tháng",
+          "result": "ready"
+        },
+        {
+          "id": "m6",
+          "text": "6 tháng",
+          "result": "ready"
+        },
+        {
+          "id": "m12",
+          "text": "12 tháng",
+          "result": "ready"
+        },
+        {
+          "id": "long",
+          "text": "Lâu dài",
           "result": "ready"
         }
       ]
