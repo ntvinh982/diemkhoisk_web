@@ -1,34 +1,34 @@
 {
   "version": 1,
-  "revision": 60,
+  "revision": 61,
   "updatedAt": "2026-12-22T03:21:10.142Z",
   "faq": [
     {
       "id": "faq_1",
       "category": "Công việc",
       "question": "Host livestream làm những công việc gì?",
-      "answer": "Host chuẩn bị chủ đề, trang phục, trang điểm, âm thanh, ánh sáng và đường truyền; dẫn dắt phiên LIVE, trò chuyện và thể hiện năng khiếu phù hợp; chăm sóc cộng đồng, theo dõi kết quả và phối hợp với vận hành. Mục tiêu là xây dựng hình ảnh tích cực và phát triển cộng đồng người xem.",
+      "answer": "Host chuẩn bị chủ đề, trang phục, trang điểm trước phiên Live; dẫn dắt phiên Live, trò chuyện và thể hiện năng khiếu phù hợp; chăm sóc cộng đồng fan hâm mộ, theo dõi kết quả và phối hợp với vận hành. Mục tiêu là xây dựng hình ảnh tích cực và phát triển cộng đồng người xem.",
       "active": true
     },
     {
       "id": "faq_4",
       "category": "Công việc",
       "question": "Sử dụng tài khoản cá nhân hay tài khoản công ty?",
-      "answer": "Tài liệu hiện tại chưa quy định quyền sở hữu, cấp quyền và bàn giao tài khoản LIVE. Bạn cần trao đổi với tuyển dụng trước khi nhận việc. Biểu mẫu ứng tuyển không yêu cầu mật khẩu mạng xã hội.",
+      "answer": "Sử dụng tài khoản công ty. Trong thời gian còn hợp đồng chính thức, host không được Live với 1 tài khoản khác.",
       "active": true
     },
     {
       "id": "faq_6",
       "category": "Ứng tuyển",
       "question": "Không có kinh nghiệm có ứng tuyển được không?",
-      "answer": "Bạn có thể ứng tuyển và được đánh giá qua phỏng vấn, LIVE thử. Công ty xem xét khả năng giao tiếp, lắng nghe, học hỏi và sự kiên trì; năng khiếu phù hợp là lợi thế.",
+      "answer": "Bạn có thể ứng tuyển và được đánh giá qua phỏng vấn, Live thử. Công ty xem xét khả năng giao tiếp, lắng nghe, học hỏi và sự kiên trì; năng khiếu phù hợp là lợi thế.",
       "active": true
     },
     {
       "id": "faq_7",
       "category": "Ứng tuyển",
       "question": "Có bắt buộc biết hát, nhảy hoặc ngoại ngữ không?",
-      "answer": "Tài liệu ưu tiên ứng viên có khả năng ca hát, nhảy, ngoại ngữ hoặc năng khiếu phù hợp. Khả năng giao tiếp, lắng nghe, học hỏi và kiên trì cũng được xem xét qua phỏng vấn và LIVE thử; tài liệu không đặt ngưỡng chiều cao hoặc cân nặng cụ thể.",
+      "answer": "Có tài năng hoặc ngoại ngữ tiếng Anh là một điểm cộng.",
       "active": true
     },
     {
@@ -42,14 +42,14 @@
       "id": "faq_11",
       "category": "Thử việc",
       "question": "Thử việc nhận bao nhiêu?",
-      "answer": "Thử việc một tháng, thu nhập 7.770.000–9.250.000 đồng/tháng tùy từng ứng viên. Chính sách tại công ty áp dụng thử nghiệm cho 10 Host đầu tiên.",
+      "answer": "Thử việc một tháng, thu nhập 7.700.000 – 9.200.000 vnđ/tháng tùy từng ứng viên. Chính sách tại công ty áp dụng thử nghiệm cho 10 Host đầu tiên.",
       "active": true
     },
     {
       "id": "faq_12",
       "category": "Thử việc",
       "question": "Kết thúc thử việc sớm được thanh toán thế nào?",
-      "answer": "Mức 259.000 đồng/ngày áp dụng khi kết thúc sớm do không đáp ứng thời gian hoặc trạng thái, phong độ làm việc. Các lý do khác và kỳ thanh toán cần được xác nhận riêng.",
+      "answer": "Mức 260.000 đồng/ngày áp dụng khi kết thúc sớm do không đáp ứng thời gian hoặc trạng thái, phong độ làm việc.",
       "active": true
     },
     {
@@ -57,13 +57,6 @@
       "category": "Thử việc",
       "question": "Lộ trình đào tạo và đánh giá được tổ chức ra sao?",
       "answer": "Host tham gia hướng dẫn, luyện tập và đánh giá theo lộ trình thống nhất; tiếp nhận góp ý và phối hợp lên kế hoạch nội dung. Tài liệu quy định thử việc một tháng. Lịch đào tạo và người hướng dẫn cụ thể cần trao đổi với tuyển dụng.",
-      "active": true
-    },
-    {
-      "id": "faq_20",
-      "category": "Công việc",
-      "question": "Cần chuẩn bị gì cho phiên LIVE?",
-      "answer": "Chuẩn bị chủ đề, tiết mục, trang phục, trang điểm, hình ảnh, âm thanh, ánh sáng và đường truyền. Với hình thức tại nhà, bạn chủ động kiểm tra không gian và thiết bị. Danh mục hỗ trợ, trang phục và dụng cụ cụ thể cần được xác nhận; không mặc định mọi chi phí đều do công ty chi trả.",
       "active": true
     },
     {
@@ -105,29 +98,22 @@
       "id": "faq_27",
       "category": "Ứng tuyển",
       "question": "Khi nào ký hợp đồng chính thức?",
-      "answer": "Theo tài liệu, sau khi hoàn thành một tháng thử việc, Host ký hợp đồng chính thức. Các điều khoản, hồ sơ và thủ tục trước khi bắt đầu cần được trao đổi, thống nhất riêng; biểu mẫu ứng tuyển không thay thế hợp đồng.",
+      "answer": "Sau khi hoàn thành một tháng thử việc, bạn được xem xét đánh giá để ký hợp đồng chính thức. Các điều khoản, hồ sơ và thủ tục trước khi bắt đầu cần được trao đổi, thống nhất riêng; biểu mẫu ứng tuyển không thay thế hợp đồng.",
       "active": true
     },
     {
       "id": "faq_29",
       "category": "Ứng tuyển",
       "question": "Ứng tuyển có phải mua thiết bị hoặc đặt cọc không?",
-      "answer": "Biểu mẫu không có bước thu tiền hoặc đặt cọc. Tài liệu hiện tại chưa quy định đầy đủ phí, đặt cọc hoặc danh mục thiết bị được cấp. Với online tại nhà, cần kiểm tra điều kiện không gian, thiết bị và mạng; hãy xác nhận các chi phí trước khi nhận việc.",
+      "answer": "Khi Live tại công ty thì mọi thiết bị sẽ được cung cấp.",
       "active": true
     },
     {
       "id": "faq_30",
-      "question": "Nộp hồ sơ cần CV, giấy tờ cá nhân hoặc mật khẩu không?",
+      "question": "Nộp hồ sơ cần CV, giấy tờ cá nhân không?",
       "active": true,
       "category": "Tuyển chọn, hợp đồng và hồ sơ",
-      "answer": "Bước đầu không bắt buộc CV chuyên nghiệp, giấy tờ định danh hoặc mật khẩu mạng xã hội. Bạn cung cấp thông tin liên hệ và những mục cần thiết trong biểu mẫu."
-    },
-    {
-      "id": "faq_20261222_scope",
-      "category": "Chính sách",
-      "question": "Chính sách này áp dụng cho ai?",
-      "answer": "Cơ cấu tại công ty là chính sách thử nghiệm cho 10 Host đầu tiên, có thể xem xét điều chỉnh sau một tháng theo dữ liệu tuyển dụng. Ứng viên đặc biệt xuất sắc được trao đổi riêng. Không suy ra số suất còn lại hoặc chế độ cho người thứ 11. Hình thức online tại nhà được trình bày thành mục riêng.",
-      "active": true
+      "answer": "Bước đầu thử việc không bắt buộc CV chuyên nghiệp. Bạn cung cấp thông tin liên hệ và những mục cần thiết trong biểu mẫu."
     }
   ],
   "screening": [
