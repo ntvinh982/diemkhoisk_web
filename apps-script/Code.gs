@@ -3,6 +3,7 @@
  * Dán toàn bộ file này vào Extensions > Apps Script của Google Sheet (xem README.md).
  */
 var SHEET_NAME = 'Hồ sơ';
+var MAX_PER_HOUR = 40;   // tối đa số hồ sơ nhận mỗi giờ
 var AVATAR_FOLDER_NAME = 'Điểm Khởi - Ảnh ứng viên';
 var HEADERS = ['Mã hồ sơ', 'Thời gian', 'Họ tên', 'Vị trí', 'Số điện thoại', 'Số Zalo', 'Liên hệ ưu tiên', 'Thành phố',
   'Kinh nghiệm', 'Năng khiếu', 'TikTok', 'Ca làm', 'Nguồn', 'Ghi chú', 'Câu trả lời sàng lọc', 'Ảnh đại diện', 'Trạng thái', 'Người phụ trách'];
@@ -19,8 +20,17 @@ function doPost(e) {
     var phone = clean(d.phone, 40) || clean(d.zaloPhone, 40);
     if (!phone) return out({ ok: false, error: 'Vui lòng nhập số điện thoại.' });
 
-    var sheet = getSheet();
     var props = PropertiesService.getScriptProperties();
+    // Chống spam 1: Cloudflare Turnstile (chỉ kiểm tra nếu đã đặt TURNSTILE_SECRET trong Thuộc tính tập lệnh)
+    var secret = props.getProperty('TURNSTILE_SECRET');
+    if (secret && !verifyTurnstile(secret, d.turnstileToken)) return out({ ok: false, error: 'Không qua được bước kiểm tra chống spam. Vui lòng tải lại trang và thử lại.' });
+    // Chống spam 2: giới hạn tốc độ (không cần cấu hình)
+    var cache = CacheService.getScriptCache();
+    var phoneKey = 'ph_' + phone.replace(/\D/g, '');
+    if (cache.get(phoneKey)) return out({ ok: false, error: 'Số điện thoại này vừa gửi hồ sơ. Vui lòng chờ vài phút.' });
+    var hour = 'hr_' + Utilities.formatDate(new Date(), 'GMT', 'yyyyMMddHH'), cnt = Number(cache.get(hour) || 0);
+    if (cnt >= MAX_PER_HOUR) return out({ ok: false, error: 'Hệ thống đang nhận quá nhiều hồ sơ. Vui lòng thử lại sau ít phút.' });
+    var sheet = getSheet();
     // chống gửi trùng khi bấm 2 lần
     var reqId = clean(d.requestId, 80);
     if (reqId) {
@@ -36,6 +46,7 @@ function doPost(e) {
       var blob = Utilities.newBlob(Utilities.base64Decode(d.avatar.base64), 'image/jpeg', id + '.jpg');
       avatarUrl = getFolder().createFile(blob).getUrl();
     }
+    cache.put(phoneKey, '1', 600); cache.put(hour, String(cnt + 1), 3600);
     sheet.appendRow([id, new Date(), name, clean(d.role, 40), phone, clean(d.zaloPhone, 40), clean(d.preferredContact, 40),
       clean(d.city, 100), clean(d.experience, 300), clean(d.talent, 500), clean(d.tiktok, 200), clean(d.shift, 100),
       clean(d.source, 120) || 'Website', clean(d.notes, 3000), clean(d.answersText, 4000), avatarUrl, 'Hồ sơ mới', '']);
@@ -62,4 +73,12 @@ function getSheet() {
 function getFolder() {
   var it = DriveApp.getFoldersByName(AVATAR_FOLDER_NAME);
   return it.hasNext() ? it.next() : DriveApp.createFolder(AVATAR_FOLDER_NAME);
+}
+
+function verifyTurnstile(secret, token) {
+  if (!token) return false;
+  try {
+    var r = UrlFetchApp.fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'post', payload: { secret: secret, response: token }, muteHttpExceptions: true });
+    return JSON.parse(r.getContentText()).success === true;
+  } catch (e) { return false; }
 }

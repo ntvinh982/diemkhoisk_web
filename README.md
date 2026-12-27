@@ -17,3 +17,7 @@ Giao diện + nội dung + video chạy trên GitHub Pages. Hồ sơ ứng viên
 - Video: bỏ file mp4 (dưới 30 MB) vào `media/videos/`, thêm ảnh bìa jpg cùng tên, khai báo trong `data/videos.json`.
 - Màu, bố cục: `style.css`.
 - Hồ sơ ứng viên xem, lọc, đổi cột "Trạng thái" ngay trong Google Sheet; ảnh nằm trong thư mục Drive "Điểm Khởi - Ảnh ứng viên".
+
+## 4. Chống spam
+- Có sẵn, không cần cấu hình: ô ẩn chống bot, mỗi số điện thoại chỉ gửi 1 lần/10 phút, tối đa 40 hồ sơ/giờ (đổi `MAX_PER_HOUR` trong Code.gs).
+- Nên bật thêm Cloudflare Turnstile (free): vào dash.cloudflare.com > Turnstile > Add widget, Widget Mode chọn **Invisible**, Hostname thêm `ntvinh982.github.io` (và tên miền riêng nếu có). Dán **Site key** vào `DK_TURNSTILE_SITEKEY` trong `runtime-config.js`. Dán **Secret key** vào Apps Script: Project Settings > Script properties > thêm `TURNSTILE_SECRET`. Sau đó Triển khai phiên bản mới.
