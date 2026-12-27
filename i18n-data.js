@@ -5,7 +5,7 @@ window.DK_I18N={
 "CÔNG TY TNHH MTV ĐIỂM KHỞI-SK": "ĐIỂM KHỞI-SK ONE-MEMBER CO., LTD.",
 "Thông tin pháp lý": "Legal information",
 "Mã số doanh nghiệp: 1801846798": "Business registration number: 1801846798",
-"Đăng ký lần đầu: 21/12/2026, Sở Tài chính Thành phố Cần Thơ": "First registered: 21/12/2026, Department of Finance of Cần Thơ City",
+"Đăng ký lần đầu: 21/12/2026, Sở Tài chính TP. Cần Thơ": "First registered: 21/12/2026, Department of Finance of Cần Thơ City",
 "Người đại diện theo pháp luật: Trần Hiếu Trung - Giám đốc": "Legal representative: Trần Hiếu Trung - Director",
 "© 2026 CÔNG TY TNHH MTV ĐIỂM KHỞI-SK. Bảo lưu mọi quyền.": "© 2026 ĐIỂM KHỞI-SK One-Member Co., Ltd. All rights reserved.",
 
@@ -230,7 +230,7 @@ window.DK_I18N={
 "CÔNG TY TNHH MTV ĐIỂM KHỞI-SK": "ĐIỂM KHỞI-SK 一人有限责任公司",
 "Thông tin pháp lý": "法律信息",
 "Mã số doanh nghiệp: 1801846798": "企业代码：1801846798",
-"Đăng ký lần đầu: 21/12/2026, Sở Tài chính Thành phố Cần Thơ": "首次注册：2026年12月21日，芹苴市财政厅",
+"Đăng ký lần đầu: 21/12/2026, Sở Tài chính TP. Cần Thơ": "首次注册：2026年12月21日，芹苴市财政厅",
 "Người đại diện theo pháp luật: Trần Hiếu Trung - Giám đốc": "法定代表人：Trần Hiếu Trung（总经理）",
 "© 2026 CÔNG TY TNHH MTV ĐIỂM KHỞI-SK. Bảo lưu mọi quyền.": "© 2026 ĐIỂM KHỞI-SK 一人有限责任公司 版权所有。",
 
