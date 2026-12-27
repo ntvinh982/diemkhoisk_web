@@ -58,3 +58,7 @@
   document.addEventListener('DOMContentLoaded',run);
   if(document.readyState!=='loading')run();
 })();
+
+// Ẩn "#ung-tuyen" khỏi thanh địa chỉ (trang tuyển dụng là trang mặc định)
+(function(){function strip(){if(location.hash==='#ung-tuyen'&&history.replaceState)history.replaceState(null,'',location.pathname+location.search);}
+window.addEventListener('load',function(){setTimeout(strip,300);});window.addEventListener('hashchange',function(){setTimeout(strip,50);});})();
