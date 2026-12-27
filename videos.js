@@ -6,8 +6,8 @@ async function loadPublicVideos(){
  const box=document.querySelector('#publicVideosWrap'),companyBox=document.querySelector('#parentCompanyVideos');if(!box)return;
  try{const {videos}=await remote('/api/recruitment-videos');if(!box.isConnected)return;
  const work=videos.filter(v=>v.category!=='company'),company=videos.filter(v=>v.category==='company');
- if(companyBox)companyBox.innerHTML=company.map(publicVideoCard).join('');
- if(work.length)box.innerHTML=`<section class="real-videos" aria-labelledby="realVideosTitle"><span class="eyebrow">XEM TRƯỚC KHI ỨNG TUYỂN</span><h2 id="realVideosTitle">Video công việc thực tế</h2><p>Xem cách các Host trò chuyện, giao lưu và tham gia PK trên TikTok LIVE.</p><div class="real-video-grid">${work.map(publicVideoCard).join('')}</div></section>`;
+ const jd=document.querySelector('#jdClips'),jdIds=['e47fda11-1f44-44dd-8e22-dd542c4e83cd','fcc52c78-24dd-4518-b2ce-c46b7c19f012','a86df98b-6248-46bf-86d2-0324cd99224c','456d0ee6-dff6-4879-9084-9c674fe303d5'],jdVideos=jdIds.map(id=>work.find(v=>v.id===id)).filter(Boolean);if(jd)jd.innerHTML=jdVideos.map(publicVideoCard).join('');if(companyBox)companyBox.innerHTML=company.map(publicVideoCard).join('');
+ const rest=work.filter(v=>!jd||!jdIds.includes(v.id));if(rest.length)box.innerHTML=`<section class="real-videos" aria-labelledby="realVideosTitle"><span class="eyebrow">XEM TRƯỚC KHI ỨNG TUYỂN</span><h2 id="realVideosTitle">Video công việc thực tế</h2><p>Xem cách các Host trò chuyện, giao lưu và tham gia PK trên TikTok LIVE.</p><div class="real-video-grid">${rest.map(publicVideoCard).join('')}</div></section>`;
  const players=[...document.querySelectorAll('.recruitment-page video')];players.forEach(v=>{v.addEventListener('play',()=>players.forEach(other=>{if(other!==v)other.pause();}));v.querySelector('source')?.addEventListener('error',()=>v.closest('article').querySelector('.video-load-error').hidden=false);});
  }catch{if(box.isConnected)box.innerHTML='<p class="help-text">Chưa tải được video thực tế. Bạn vẫn có thể đọc thông tin và gửi hồ sơ.</p>';}
 }

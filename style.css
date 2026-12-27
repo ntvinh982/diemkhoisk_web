@@ -195,3 +195,6 @@ body[data-page=ung-tuyen] .success-box p{color:#e6dcc8}
 body[data-page=ung-tuyen] .success-box strong{color:#f6e2b3}
 body[data-page=ung-tuyen] .success-box .button{background:transparent;color:#f6e2b3;border-color:#c9a864}
 body[data-page=ung-tuyen] .success-box .button:hover{background:#4a3a66}
+
+.income-highlights{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.jd-section .jd-clips{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}.jd-clips .real-video-card video{aspect-ratio:9/14}.jd-clips .real-video-copy{padding:10px 12px}.jd-clips .real-video-copy h3{font-size:13px}
